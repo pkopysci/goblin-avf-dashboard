@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Open XPanel</title>
+    <style>
+      :root {
+        /** Base colors */
+        --clr-dark-a0: #000000;
+        --clr-light-a0: #ffffff;
+
+        --clr-alert-a0: #f6730c;
+        --clr-ok-a0: #7a9d49;
+
+        /** Theme primary colors */
+        --clr-primary-a0: #00948f;
+        --clr-primary-a10: #3ba09b;
+        --clr-primary-a20: #59aca7;
+        --clr-primary-a30: #73b7b3;
+        --clr-primary-a40: #8cc3bf;
+        --clr-primary-a50: #a3cfcc;
+
+        /** Theme surface colors */
+        --clr-surface-a0: #121212;
+        --clr-surface-a10: #282828;
+        --clr-surface-a20: #3f3f3f;
+        --clr-surface-a30: #575757;
+        --clr-surface-a40: #717171;
+        --clr-surface-a50: #8b8b8b;
+      }
+
+      body {
+        font-family: "Segoe UI", sans-serif;
+        background-color: var(--clr-surface-a0);
+        color: var(--clr-light-a0);
+        height: 99vh;
+      }
+
+      button {
+        background: var(--clr-primary-a0);
+        color: (var(--clr-light-a0));
+        border: none;
+        border-radius: 5px;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        width: 200px;
+        padding: 20px;
+        font-size: 1.2em;
+      }
+      button:hover {
+        background-color: var(--clr-primary-a20);
+      }
+
+      .content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 75vw;
+        margin: 0 auto;
+      }
+
+      .column-wrapper {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+      }
+      .column {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="content">
+      <h1>Dashboard Launcher</h1>
+      <p style="font-size: 1.3em">This will open a new tab or window</p>
+      <div class="column-wrapper">
+        <div class="column">
+          <button onClick="onOpenDashboard()">Open Dashboard</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const props = new URL(location.href)
+      const host = props.searchParams.get("host");
+      const dashboardId = props.searchParams.get("dashboardid");
+      const xpid = props.searchParams.get("host"); 
+      const authToken = props.searchParams.get("authToken")
+
+      const onOpenDashboard = (index) => {
+        let address = `https://${host}/dashboard/index.html?host=${host}&dashboardId=${dashboardId}$xpid=${xpid}&authToken=${authToken}`;
+        
+        console.log(address);
+
+        window.open(address, "_blank");
+      };
+    </script>
+  </body>
+</html>

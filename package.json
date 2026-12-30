@@ -1,0 +1,39 @@
+{
+  "name": "goblin-avf-dashboard",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "archive": "ch5-cli archive -p goblin-avf-dashboard-2.0.0 -d dist -o tsw",
+    "build-full": "npm run build &&  npm run archive",
+    "preview": "vite preview",
+    "lint": "eslint . --fix",
+    "format": "prettier --write src/"
+  },
+  "dependencies": {
+    "@crestron/ch5-crcomlib": "^2.15.0",
+    "@crestron/ch5-utilities-cli": "^2.0.0",
+    "@crestron/ch5-webxpanel": "^2.8.0",
+    "apexcharts": "^4.7.0",
+    "pinia": "^3.0.1",
+    "vee-validate": "^4.15.1",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0",
+    "vue-toastification": "^2.0.0-rc.5",
+    "vue3-apexcharts": "^1.8.0",
+    "vue3-slider": "^1.10.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "@vitejs/plugin-vue": "^5.2.3",
+    "@vue/eslint-config-prettier": "^10.2.0",
+    "eslint": "^9.22.0",
+    "eslint-plugin-vue": "~10.0.0",
+    "globals": "^16.0.0",
+    "prettier": "3.5.3",
+    "vite": "^6.2.4",
+    "vite-plugin-vue-devtools": "^7.7.2"
+  }
+}

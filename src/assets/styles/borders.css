@@ -1,0 +1,31 @@
+.border-bottom {
+  border-bottom: 1px solid var(--clr-surface-a30);
+}
+
+.border-right {
+  border-right: 1px solid var(--clr-surface-a30);
+}
+
+.border-top {
+  border-top: 1px solid var(--clr-surface-a30);
+}
+
+.border-left {
+  border-left: 1px solid var(--clr-surface-a30);
+}
+
+.border {
+  border: 1px solid var(--clr-surface-a30);
+}
+
+.border-round-5 {
+  border-radius: 5px;
+}
+
+.border-round-10 {
+  border-radius: 10px;
+}
+
+.border-round-15 {
+  border-radius: 15px;
+}

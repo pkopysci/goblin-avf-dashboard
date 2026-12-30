@@ -1,0 +1,86 @@
+:root {
+  /** Base colors */
+  --clr-dark-a0: #000000;
+  --clr-light-a0: #ffffff;
+
+  --clr-alert-a0: #f6730c;
+  --clr-ok-a0: #7a9d49;
+
+  /** Theme primary colors */
+  --clr-primary-a0: #00948f;
+  --clr-primary-a10: #3ba09b;
+  --clr-primary-a20: #59aca7;
+  --clr-primary-a30: #73b7b3;
+  --clr-primary-a40: #8cc3bf;
+  --clr-primary-a50: #a3cfcc;
+
+  /** Theme surface colors */
+  --clr-surface-a0: #121212;
+  --clr-surface-a10: #282828;
+  --clr-surface-a20: #3f3f3f;
+  --clr-surface-a30: #575757;
+  --clr-surface-a40: #717171;
+  --clr-surface-a50: #8b8b8b;
+}
+
+.bg-surface-a0 {
+  background-color: var(--clr-surface-a0);
+}
+.bg-surface-a10 {
+  background-color: var(--clr-surface-a10);
+}
+.bg-surface-a20 {
+  background-color: var(--clr-surface-a20);
+}
+.bg-surface-a30 {
+  background-color: var(--clr-surface-a30);
+}
+.bg-surface-a40 {
+  background-color: var(--clr-surface-a40);
+}
+.bg-surface-a50 {
+  background-color: var(--clr-surface-a50);
+}
+
+.primary-a0 {
+  color: var(--clr-primary-a0);
+}
+.primary-a10 {
+  color: var(--clr-primary-a10);
+}
+.primary-a20 {
+  color: var(--clr-primary-a20);
+}
+.primary-a30 {
+  color: var(--clr-primary-a30);
+}
+.primary-a40 {
+  color: var(--clr-primary-a40);
+}
+.primary-a50 {
+  color: var(--clr-primary-a50);
+}
+
+.light {
+  color: var(--clr-light-a0);
+}
+
+.dark {
+  color: var(--clr-dark-a0);
+}
+
+.alert {
+  color: var(--clr-alert-a0);
+}
+
+.ok {
+  color: var(--clr-ok-a0);
+}
+
+.bg-alert {
+  background-color: var(--clr-alert-a0);
+}
+
+.bg-ok {
+  background-color: var(--clr-ok-a0);
+}
